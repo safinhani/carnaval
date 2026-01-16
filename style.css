@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    animation: gradient 10s ease infinite;
+    background: linear-gradient(45deg, #ff6ec4, #7873f5, #66ffda, #fffc65);
+    background-size: 400% 400%;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.titulo {
+    font-family: "Impact", sans-serif;
+    font-size: 60px;
+    margin: 0;
+    color: white;
+}
+
+nav a {
+    margin: 0 15px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Caixa de texto branca */
+.caixa-texto {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Galeria */
+.galeria {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.foto img {
+    width: 100%;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+/* Animação no hover */
+.foto:hover img {
+    transform: scale(1.08);
+    cursor: pointer;
+}
